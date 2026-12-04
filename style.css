@@ -1113,4 +1113,13 @@ button {
         font-size: 1.75rem;
         margin-bottom: 18px;
     }
+
+}
+
+#game-screen,
+#game-canvas,
+.touch-btn {
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
 }
